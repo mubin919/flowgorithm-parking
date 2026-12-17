@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Main"/>
+        <attribute name="authors" value="Abdurafikov-Mubin"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-17 03:37:14 "/>
+        <attribute name="created" value="QWJkdXJhZmlrb3YtTXViaW47UEMtMTM7MjAyNi0xMi0xNzsiMDM6MTU6MTcgIjszMTcx"/>
+        <attribute name="edited" value="QWJkdXJhZmlrb3YtTXViaW47UEMtMTM7MjAyNi0xMi0xNzsiMDM6Mzc6MTQgIjsyOzMyODE="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="minutes, hours, fee" type="Integer" array="False" size=""/>
+            <input variable="minutes"/>
+            <assign variable="hours" expression="0"/>
+            <while expression="hours * 60&lt;minutes">
+                <assign variable="hours" expression="hours+1"/>
+            </while>
+            <assign variable="fee" expression="hours *3000"/>
+            <output expression="&quot;&#1050; &#1086;&#1087;&#1083;&#1072;&#1090;&#1077;:&quot; &amp; fee" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
