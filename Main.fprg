@@ -4,49 +4,61 @@
         <attribute name="name" value="Main"/>
         <attribute name="authors" value="Abdurafikov-Mubin"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-17 04:37:44 "/>
+        <attribute name="saved" value="2026-12-20 12:41:04 "/>
         <attribute name="created" value="QWJkdXJhZmlrb3YtTXViaW47UEMtMTM7MjAyNi0xMi0xNzsiMDM6MTU6MTcgIjszMTcx"/>
         <attribute name="edited" value="QWJkdXJhZmlrb3YtTXViaW47UEMtMTM7MjAyNi0xMi0xNzsiMDQ6Mzc6NDQgIjszOzMyODY="/>
+        <attribute name="edited" value="QU5VQklTO1NIT0hKQUhPTlMtTEFQVDsyMDI2LTEyLTIwOyIxMjo0MTowNCAiOzE7Mjg0Nw=="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
             <declare name="minutes, hours, fee" type="Integer" array="False" size=""/>
+            <declare name="cars, revenue" type="Integer" array="False" size=""/>
+            <assign variable="cars" expression="0"/>
+            <assign variable="revenue" expression="0"/>
             <output expression="&quot;&#1089;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086; &#1078;&#1076;&#1072;&#1083;&#1080;&quot;" newline="True"/>
             <input variable="minutes"/>
-            <if expression="minutes &gt;1440">
-                <then>
-                    <output expression="&quot;&#1073;&#1054;&#1051;&#1068;&#1064;&#1045; &#1057;&#1059;&#1058;&#1054;&#1050;&quot;" newline="True"/>
-                </then>
-                <else>
-                    <if expression="minutes &lt; 0">
-                        <then>
-                            <output expression="&quot;&#1053;&#1077;&#1074;&#1077;&#1088;&#1085;&#1086;&#1077; &#1074;&#1088;&#1077;&#1084;&#1103;&quot;" newline="True"/>
-                        </then>
-                        <else>
-                            <if expression="minutes &lt;= 15">
-                                <then>
-                                    <assign variable="fee" expression="0"/>
-                                </then>
-                                <else>
-                                    <assign variable="hours" expression="0"/>
-                                    <while expression="hours * 60&lt;minutes">
-                                        <assign variable="hours" expression="hours+1"/>
-                                    </while>
-                                    <assign variable="fee" expression="hours *3000"/>
-                                </else>
-                            </if>
-                            <if expression="fee &gt; 20000">
-                                <then>
-                                    <assign variable="fee" expression="20000"/>
-                                </then>
-                                <else/>
-                            </if>
-                            <output expression="&quot;&#1050; &#1086;&#1087;&#1083;&#1072;&#1090;&#1077;:&quot; &amp; fee" newline="True"/>
-                        </else>
-                    </if>
-                </else>
-            </if>
+            <while expression="minutes != 0">
+                <if expression="minutes &gt;1440">
+                    <then>
+                        <output expression="&quot;&#1073;&#1054;&#1051;&#1068;&#1064;&#1045; &#1057;&#1059;&#1058;&#1054;&#1050;&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <if expression="minutes &lt; 0">
+                            <then>
+                                <output expression="&quot;&#1053;&#1077;&#1074;&#1077;&#1088;&#1085;&#1086;&#1077; &#1074;&#1088;&#1077;&#1084;&#1103;&quot;" newline="True"/>
+                            </then>
+                            <else>
+                                <if expression="minutes &lt;= 15">
+                                    <then>
+                                        <assign variable="fee" expression="0"/>
+                                    </then>
+                                    <else>
+                                        <assign variable="hours" expression="0"/>
+                                        <while expression="hours * 60&lt;minutes">
+                                            <assign variable="hours" expression="hours+1"/>
+                                        </while>
+                                        <assign variable="fee" expression="hours *3000"/>
+                                    </else>
+                                </if>
+                                <if expression="fee &gt; 20000">
+                                    <then>
+                                        <assign variable="fee" expression="20000"/>
+                                    </then>
+                                    <else/>
+                                </if>
+                                <output expression="&quot;&#1050; &#1086;&#1087;&#1083;&#1072;&#1090;&#1077;:&quot; &amp; fee" newline="True"/>
+                                <assign variable="cars" expression="cars + 1"/>
+                                <assign variable="revenue" expression="revenue + fee"/>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+                <output expression="&quot;&#1089;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086; &#1078;&#1076;&#1072;&#1083;&#1080;&quot;" newline="True"/>
+                <input variable="minutes"/>
+            </while>
+            <output expression="&quot;&#1052;&#1072;&#1096;&#1080;&#1085;: &quot; &amp; cars" newline="True"/>
+            <output expression="&quot;&#1042;&#1099;&#1088;&#1091;&#1095;&#1082;&#1072;: &quot; &amp; revenue" newline="True"/>
         </body>
     </function>
 </flowgorithm>
