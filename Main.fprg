@@ -4,10 +4,10 @@
         <attribute name="name" value="Main"/>
         <attribute name="authors" value="Abdurafikov-Mubin"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-20 12:41:04 "/>
+        <attribute name="saved" value="2026-12-20 01:01:41 "/>
         <attribute name="created" value="QWJkdXJhZmlrb3YtTXViaW47UEMtMTM7MjAyNi0xMi0xNzsiMDM6MTU6MTcgIjszMTcx"/>
         <attribute name="edited" value="QWJkdXJhZmlrb3YtTXViaW47UEMtMTM7MjAyNi0xMi0xNzsiMDQ6Mzc6NDQgIjszOzMyODY="/>
-        <attribute name="edited" value="QU5VQklTO1NIT0hKQUhPTlMtTEFQVDsyMDI2LTEyLTIwOyIxMjo0MTowNCAiOzE7Mjg0Nw=="/>
+        <attribute name="edited" value="QU5VQklTO1NIT0hKQUhPTlMtTEFQVDsyMDI2LTEyLTIwOyIwMTowMTo0MSAiOzI7Mjg0Mw=="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -16,7 +16,7 @@
             <declare name="cars, revenue" type="Integer" array="False" size=""/>
             <assign variable="cars" expression="0"/>
             <assign variable="revenue" expression="0"/>
-            <output expression="&quot;&#1089;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086; &#1078;&#1076;&#1072;&#1083;&#1080;&quot;" newline="True"/>
+            <output expression="&quot;&#1089;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086; &#1078;&#1076;&#1072;&#1083;&#1080;?&quot;" newline="True"/>
             <input variable="minutes"/>
             <while expression="minutes != 0">
                 <if expression="minutes &gt;1440">
@@ -54,7 +54,7 @@
                         </if>
                     </else>
                 </if>
-                <output expression="&quot;&#1089;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086; &#1078;&#1076;&#1072;&#1083;&#1080;&quot;" newline="True"/>
+                <output expression="&quot;&#1089;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086; &#1078;&#1076;&#1072;&#1083;&#1080;?&quot;" newline="True"/>
                 <input variable="minutes"/>
             </while>
             <output expression="&quot;&#1052;&#1072;&#1096;&#1080;&#1085;: &quot; &amp; cars" newline="True"/>
